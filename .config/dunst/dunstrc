@@ -7,6 +7,7 @@ padding = 12
 horizontal_padding = 12
 line_height = 2
 corner_radius = 10
+follow = mouse
 
 frame_width = 1
 frame_color = "#2d5a27cc"
